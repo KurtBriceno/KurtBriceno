@@ -12,7 +12,6 @@ Also a photographer, video maker and composer, so I care about how things look a
 - **[Spanish learning platform](https://spanishwithkurt.com)**: a complete language-teaching platform with its own Spanish publishing line, from A1 to C2: lessons, readings and audio for more than four years of study with one student. Live classroom, student area and teacher panel. Almost 250 commits in just five weeks.
 - **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers. Public site, student campus and teacher panel in one Next.js app.
 - **[rostyslavholubov.com](https://rostyslavholubov.com)**: bilingual website for a classical guitarist, with its own admin panel. Built from scratch.
-- **[kurtbriceno.com](https://kurtbriceno.com)**: my personal site: platforms, video, photography and music.
 
 ## How I work
 
