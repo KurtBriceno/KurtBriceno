@@ -10,7 +10,7 @@ Also a photographer, video maker and composer, so I care about how things look a
   Its private repository, RUST-HL, holds **3,000+ commits in 10 months**, across 238 days of work: every migration, every production bug and every fix.
 - **[SignaLines.com](https://signalines.com)**: white-label trading platforms for communities, built on the same engine.
 - **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers. Public site, student campus and teacher panel in one Next.js app.
-- **[rostyslavholubov.com](https://rostyslavholubov.com)**: bilingual website for a classical guitarist, with its own admin panel. No WordPress.
+- **[rostyslavholubov.com](https://rostyslavholubov.com)**: bilingual website for a classical guitarist, with its own admin panel. Built from scratch.
 - **[kurtbriceno.com](https://kurtbriceno.com)**: my personal site: platforms, video, photography and music.
 
 ## How I work
