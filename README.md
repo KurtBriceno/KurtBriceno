@@ -1,6 +1,6 @@
 # Kurt Briceño
 
-AI product builder. I design and ship complete platforms from scratch, building with AI coding tools (Claude, GPT and others) from the first idea to production.
+AI product builder. I design and ship complete platforms from scratch, building with AI coding tools (Claude, Codex, Cursor and others) from the first idea to production.
 
 Also a photographer, video maker and composer, so I care about how things look and feel, not only how they work.
 
