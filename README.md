@@ -15,7 +15,8 @@ Also a photographer, video maker and composer, so I care about how things look a
 - **[SignaLines.com](https://signalines.com)**: white-label trading platforms for communities, built on the same engine.
 - **[Spanish learning platform](https://spanishwithkurt.com)**: a complete Spanish-teaching platform, built from scratch and alone. Live classroom with high-quality real-time audio and video calls, where teacher and student share the same page, cursors and handwritten notes, plus a student area and a teacher panel.
   It runs on its own publishing line, also created from scratch: **40 books from A1 to C2** (grammar, conversation, practice, texts with audio, cultural readings, dialogues, conjugation, DELE exam prep and 7 graded novels), with more than 1,900 lessons. **Almost 480 commits in under six weeks.**
-- **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers. Public site, student campus and teacher panel in one Next.js app.
+- **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers, built from scratch and alone. A six-course path: initial teacher training (A1–A2), specialisations for B1–B2 and C1–C2, and DELE exam preparation for every level. The initial course alone holds **about 100 hours of narrated, interactive classes**, with quizzes, a final exam and certificates.
+  Its teaching material comes from the same publishing line as the Spanish platform, so future teachers learn with the very books they will teach with. Public site, student campus and teacher panel in one Next.js app.
 
 ## How I work
 
