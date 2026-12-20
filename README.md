@@ -19,7 +19,7 @@ Also a photographer, video maker and composer, so I care about how things look a
 
 ## In development
 
-- **LATAM, a Web3 strategy game for Telegram**: a Mini App where players from all over Latin America build villages on a hex map of the continent, gather resources, trade in a market and join forces with their country to raise weekly Wonders, with a football league and national teams on the side. Seasonal rewards in the $LATAM token on TON. Rust game server, React Mini App, Telegram bot and admin panel, built from scratch and alone. **More than 400 illustrations, all created by me**, from villages to Wonders. Launch planned for 2027.
+- **Web3 strategy game for Telegram**: a Mini App where players from all over Latin America build villages on a hex map of the continent, gather resources, trade in a market and join forces with their country to raise weekly Wonders, with a football league and national teams on the side. Seasonal rewards in its own token on TON. Rust game server, React Mini App, Telegram bot and admin panel, built from scratch and alone. **More than 400 illustrations, all created by me**, from villages to Wonders. Launch planned for 2027.
 
 ## How I work
 
