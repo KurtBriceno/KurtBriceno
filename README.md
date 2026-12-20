@@ -12,7 +12,6 @@ Also a photographer, video maker and composer, so I care about how things look a
 - **[Spanish learning platform](https://spanishwithkurt.com)**: a complete Spanish-teaching platform, built from scratch and alone. Live classroom with high-quality real-time audio and video calls, where teacher and student share the same page, cursors and handwritten notes, plus a student area and a teacher panel.
   It runs on its own publishing line, also created from scratch: **40 books from A1 to C2** (grammar, conversation, practice, texts with audio, cultural readings, dialogues, conjugation, DELE exam prep and 7 graded novels), with more than 1,900 lessons. **Almost 480 commits in under six weeks.**
 - **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers. Public site, student campus and teacher panel in one Next.js app.
-- **[rostyslavholubov.com](https://rostyslavholubov.com)**: bilingual website for a classical guitarist, with its own admin panel. Built from scratch.
 
 ## How I work
 
