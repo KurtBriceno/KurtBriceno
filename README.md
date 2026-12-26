@@ -14,7 +14,7 @@ Also a photographer, video maker and composer, so I care about how things look a
   - Its private repository, RUST-HL, holds **3,100+ commits in 10 months**, across 241 days of work: every migration, every production bug and every fix.
 - **[Spanish learning platform](https://spanishwithkurt.com)**: a complete Spanish-teaching platform, built from scratch and alone. Live classroom with high-quality real-time audio and video calls, where teacher and student share the same page, cursors and handwritten notes, plus a student area and a teacher panel.
   It runs on its own publishing line, also created from scratch: **58 books from A1 to C2** (grammar, conversation, practice, texts with audio, cultural readings, dialogues, conjugation, DELE exam prep and 12 graded novels), with more than 2,000 lessons. **More than 750 commits in under seven weeks.**
-- **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers, built from scratch and alone. A six-course path: initial teacher training (A1–A2), specialisations for B1–B2 and C1–C2, and DELE exam preparation for every level. The initial course alone holds **95 hours of narrated, interactive classes**, with quizzes, a final exam and certificates.
+- **[Cátedra ELE](https://catedraele.com)**: training platform for Spanish teachers, built from scratch and alone. A six-course path: initial teacher training (A1–A2), specialisations for B1–B2 and C1–C2, and DELE exam preparation for every level. The initial course alone holds **95 hours of guided, interactive classes**, with quizzes, a final exam and certificates.
   Its teaching material comes from the same publishing line as the Spanish platform, so future teachers learn with the very books they will teach with. Public site, student campus and teacher panel in one Next.js app.
 
 ## In development
@@ -23,4 +23,4 @@ Also a photographer, video maker and composer, so I care about how things look a
 
 ## How I work
 
-I build with AI every day: I plan the product, direct the agents, review what they write and fix what breaks in production. My repositories are private; I can give read access during a hiring process.
+I build with AI every day: I plan the product, direct the agents, review what they write and fix what breaks in production. My repositories are private.
